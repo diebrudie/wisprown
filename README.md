@@ -23,7 +23,7 @@ Current version: [0.9.2](https://github.com/diebrudie/wisprown/releases/tag/v0.9
 - **Your own dictionary:** add names and terms, and it learns from the corrections you make.
 - **Optional AI clean-up:** bring your own API key to remove filler words. Off by default.
 - **Insights:** words per day, words per minute, streaks and time saved compared to typing. Count from today whenever you want a fresh start.
-- **Notetaker:** transcribe a call or interview while it runs, with your lines as "Me" and the other side as "Them". Add the people's names afterwards and every line shows who spoke. With your own API key it writes a summary with key points and a fitting title. Copy it, or download it as a PDF or Markdown file. A small floating widget shows the time and a Stop button, and WisprOwn can notice when a call starts or a calendar meeting is due. Tell the people on the call first.
+- **Notetaker:** transcribe a call or interview while it runs, with your lines as "Me" and the other side as "Them". Add the people's names afterwards and every line shows who spoke. Fix or delete any line by clicking the pen next to it. With your own API key it writes a summary with key points and a fitting title. Copy it, or download it as a PDF or Markdown file. A small floating widget shows the time and a Stop button, and WisprOwn can notice when a call starts or a calendar meeting is due. Tell the people on the call first.
 
 ## Requirements
 
