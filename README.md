@@ -9,7 +9,7 @@ no cloud, no subscription, and your audio never leaves your computer.
 
 **[⬇ Download the latest version](https://github.com/diebrudie/wisprown/releases/latest/download/WisprOwn.zip)**
 
-Current version: [0.9.2](https://github.com/diebrudie/wisprown/releases/tag/v0.9.2), released 28 November 2026
+Current version: [0.9.3](https://github.com/diebrudie/wisprown/releases/tag/v0.9.3), released 28 November 2026
 
 </div>
 
